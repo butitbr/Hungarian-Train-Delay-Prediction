@@ -1,0 +1,45 @@
+2026-12-13 02:36:56,762 - __main__ - INFO - ============================================================
+2026-12-13 02:36:56,762 - __main__ - INFO - TRAIN DATA COLLECTION STARTED
+2026-12-13 02:36:56,762 - __main__ - INFO - ============================================================
+2026-12-13 02:36:56,762 - __main__ - INFO - Date: today
+2026-12-13 02:36:56,762 - __main__ - INFO - Max routes: all
+2026-12-13 02:36:56,762 - __main__ - INFO - Batch size: 10
+2026-12-13 02:36:56,762 - __main__ - INFO - Max concurrent requests: 5
+2026-12-13 02:36:56,762 - __main__ - INFO - Weather collection: disabled (use separate forecast collection)
+2026-12-13 02:36:56,762 - __main__ - INFO - Mode: INCREMENTAL (merge)
+2026-12-13 02:36:56,762 - __main__ - INFO - ============================================================
+
+2026-12-13 02:36:56,762 - root - INFO - Collecting train data for 2026-12-13
+2026-12-13 02:36:56,762 - root - INFO - Max routes: all
+2026-12-13 02:36:56,762 - root - INFO - Batch size: 10
+2026-12-13 02:36:56,762 - root - INFO - Max concurrent requests: 5
+2026-12-13 02:36:56,762 - root - INFO - Request timeout (s): 10
+2026-12-13 02:36:56,762 - root - INFO - Trying API endpoint: https://mavplusz.hu/otp2-backend/otp/gtfs/v1
+2026-12-13 02:37:01,475 - root - INFO - Successfully connected to: https://mavplusz.hu/otp2-backend/otp/gtfs/v1
+2026-12-13 02:46:53,126 - root - INFO - Fetched 212983 trains from API
+2026-12-13 02:47:05,997 - root - INFO - Converted to DataFrame: 2526203 rows × 23 columns
+2026-12-13 02:47:06,103 - root - INFO - Filtered to relevant trains: 2526203 → 83849 records (removed 2442354 future departures)
+2026-12-13 02:47:07,070 - root - INFO - Incremental save mode: 83849 new records
+2026-12-13 02:47:07,071 - utils.incremental_merge - INFO - No existing file at data/collected/trains_20261213.csv, returning new data
+2026-12-13 02:47:07,583 - root - INFO - Saved 83849 total records to data/collected/trains_20261213.csv
+2026-12-13 02:47:07,583 - root - INFO - File size: 29358.64 KB
+2026-12-13 02:47:07,738 - root - INFO - 
+============================================================
+2026-12-13 02:47:07,738 - root - INFO - COLLECTION SUMMARY
+2026-12-13 02:47:07,738 - root - INFO - ============================================================
+2026-12-13 02:47:07,738 - root - INFO - Total records: 83849
+2026-12-13 02:47:07,739 - root - INFO - Unique trains: 11858
+2026-12-13 02:47:07,743 - root - INFO - Unique routes: 2884
+2026-12-13 02:47:07,744 - root - INFO - Unique stations: 8777
+2026-12-13 02:47:07,745 - root - INFO - 
+Realtime data:
+2026-12-13 02:47:07,745 - root - INFO -   - Modified states: 1413 (1.7%)
+2026-12-13 02:47:07,745 - root - INFO -   - Records with delays: 412 (0.5%)
+2026-12-13 02:47:07,747 - root - INFO -   - Average delay: 3.0 minutes
+2026-12-13 02:47:07,747 - root - INFO -   - Max delay: 75.0 minutes
+2026-12-13 02:47:07,747 - root - INFO -   - Min delay: -4.0 minutes
+2026-12-13 02:47:07,747 - root - INFO - ============================================================
+
+2026-12-13 02:47:07,747 - __main__ - INFO - ============================================================
+2026-12-13 02:47:07,747 - __main__ - INFO - COLLECTION COMPLETED SUCCESSFULLY
+2026-12-13 02:47:07,747 - __main__ - INFO - ============================================================
