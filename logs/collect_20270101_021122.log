@@ -1,0 +1,47 @@
+2027-01-01 02:11:22,870 - __main__ - INFO - ============================================================
+2027-01-01 02:11:22,870 - __main__ - INFO - TRAIN DATA COLLECTION STARTED
+2027-01-01 02:11:22,870 - __main__ - INFO - ============================================================
+2027-01-01 02:11:22,870 - __main__ - INFO - Date: today
+2027-01-01 02:11:22,870 - __main__ - INFO - Max routes: all
+2027-01-01 02:11:22,870 - __main__ - INFO - Batch size: 10
+2027-01-01 02:11:22,870 - __main__ - INFO - Max concurrent requests: 5
+2027-01-01 02:11:22,870 - __main__ - INFO - Weather collection: disabled (use separate forecast collection)
+2027-01-01 02:11:22,870 - __main__ - INFO - Mode: INCREMENTAL (merge)
+2027-01-01 02:11:22,870 - __main__ - INFO - ============================================================
+
+2027-01-01 02:11:22,870 - root - INFO - Collecting train data for 2027-01-01
+2027-01-01 02:11:22,870 - root - INFO - Max routes: all
+2027-01-01 02:11:22,870 - root - INFO - Batch size: 10
+2027-01-01 02:11:22,870 - root - INFO - Max concurrent requests: 5
+2027-01-01 02:11:22,870 - root - INFO - Request timeout (s): 10
+2027-01-01 02:11:22,870 - root - INFO - Trying API endpoint: https://mavplusz.hu/otp2-backend/otp/gtfs/v1
+2027-01-01 02:11:28,043 - root - INFO - Successfully connected to: https://mavplusz.hu/otp2-backend/otp/gtfs/v1
+2027-01-01 02:23:40,311 - root - WARNING - API returned HTTP 502 from https://mavplusz.hu/otp2-backend/otp/gtfs/v1
+2027-01-01 02:23:40,311 - root - WARNING - Response body: '<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center></center>\r\n</body>\r\n</html>\r\n'
+2027-01-01 02:25:09,250 - root - INFO - Fetched 180613 trains from API
+2027-01-01 02:25:22,978 - root - INFO - Converted to DataFrame: 2194059 rows × 23 columns
+2027-01-01 02:25:23,077 - root - INFO - Filtered to relevant trains: 2194059 → 61359 records (removed 2132700 future departures)
+2027-01-01 02:25:24,218 - root - INFO - Incremental save mode: 61359 new records
+2027-01-01 02:25:24,219 - utils.incremental_merge - INFO - No existing file at data/collected/trains_20270101.csv, returning new data
+2027-01-01 02:25:24,695 - root - INFO - Saved 61359 total records to data/collected/trains_20270101.csv
+2027-01-01 02:25:24,695 - root - INFO - File size: 21539.79 KB
+2027-01-01 02:25:24,785 - root - INFO - 
+============================================================
+2027-01-01 02:25:24,786 - root - INFO - COLLECTION SUMMARY
+2027-01-01 02:25:24,786 - root - INFO - ============================================================
+2027-01-01 02:25:24,786 - root - INFO - Total records: 61359
+2027-01-01 02:25:24,787 - root - INFO - Unique trains: 8136
+2027-01-01 02:25:24,788 - root - INFO - Unique routes: 2062
+2027-01-01 02:25:24,789 - root - INFO - Unique stations: 7077
+2027-01-01 02:25:24,790 - root - INFO - 
+Realtime data:
+2027-01-01 02:25:24,790 - root - INFO -   - Modified states: 905 (1.5%)
+2027-01-01 02:25:24,790 - root - INFO -   - Records with delays: 380 (0.6%)
+2027-01-01 02:25:24,791 - root - INFO -   - Average delay: 4.1 minutes
+2027-01-01 02:25:24,791 - root - INFO -   - Max delay: 34.0 minutes
+2027-01-01 02:25:24,791 - root - INFO -   - Min delay: -3.0 minutes
+2027-01-01 02:25:24,791 - root - INFO - ============================================================
+
+2027-01-01 02:25:24,791 - __main__ - INFO - ============================================================
+2027-01-01 02:25:24,791 - __main__ - INFO - COLLECTION COMPLETED SUCCESSFULLY
+2027-01-01 02:25:24,791 - __main__ - INFO - ============================================================
